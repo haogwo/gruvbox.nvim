@@ -162,7 +162,7 @@ function M.apply(p, config)
     hi("@boolean",                { link = "Boolean" })
 
     hi("@keyword",                        { fg = p.bright_red, italic = italic })
-    hi("@keyword.import",                 { fg = p.bright_cyan })
+    hi("@keyword.import",                 { fg = p.bright_red, italic = italic })
     hi("@keyword.return",                 { fg = p.bright_red })
     hi("@keyword.operator",               { fg = p.bright_orange })
     hi("@keyword.exception",              { fg = p.bright_red })
