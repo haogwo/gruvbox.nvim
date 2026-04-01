@@ -5,8 +5,7 @@ local function hi(name, val)
 end
 
 function M.apply(p, config)
-    local italic = config.italics and "italic" or nil
-    local bold   = "bold"
+    local italic = config.italics and true or nil
 
     -- ── Terminal colors ──────────────────────────────────────────────────────
     vim.g.terminal_color_0  = p.bg1
